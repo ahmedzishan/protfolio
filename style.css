@@ -6,16 +6,20 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Poppins', sans-serif;
     line-height: 1.6;
     color: #333;
     overflow-x: hidden;
+    font-size: 16px;
 }
 
 a {
     text-decoration: none;
     color: inherit;
 }
+
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
 
 /* Navigation */
 #navbar {
@@ -41,6 +45,7 @@ a {
     color: #2c3e50;
     transition: all 0.3s ease;
     position: relative;
+    font-size: 1rem;
 }
 
 #navbar a:hover {
@@ -88,14 +93,21 @@ a {
 
 .hero h1 {
     font-size: clamp(3rem, 8vw, 6rem);
-    margin-bottom: 1rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
     z-index: 2;
+    letter-spacing: -1px;
 }
 
 .hero p {
-    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
     font-weight: 300;
+    opacity: 0.9;
+    max-width: 600px;
+    line-height: 1.8;
     z-index: 2;
+    margin-top: 10px;
+    padding: 0 20px;
 }
 
 /* Sections */
@@ -107,6 +119,7 @@ section {
 
 h2 {
     font-size: 2.5rem;
+    font-weight: 700;
     text-align: center;
     margin-bottom: 3rem;
     color: #2c3e50;
@@ -125,10 +138,24 @@ h2::after {
     border-radius: 2px;
 }
 
+/* About Section */
+#about {
+    text-align: center;
+}
+
+#about p {
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
 /* Projects */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 2rem;
 }
 
@@ -159,7 +186,8 @@ h2::after {
 }
 
 .project-card h3 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
+    font-weight: 600;
     margin-bottom: 1rem;
     color: #2c3e50;
 }
@@ -167,6 +195,8 @@ h2::after {
 .project-card p {
     color: #7f8c8d;
     margin-bottom: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.8;
 }
 
 .project-card a {
@@ -176,6 +206,7 @@ h2::after {
     padding: 0.8rem 1.5rem;
     border-radius: 50px;
     font-weight: 600;
+    font-size: 0.9rem;
     transition: all 0.3s ease;
     box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
 }
@@ -188,6 +219,19 @@ h2::after {
 /* Contact Form */
 #contact {
     background: #f8f9fa;
+    max-width: 100%;
+    padding: 100px 5%;
+}
+
+#contact h2 {
+    margin-bottom: 3rem;
+}
+
+#contact p {
+    text-align: center;
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 2rem;
 }
 
 form {
@@ -204,7 +248,14 @@ input, textarea {
     border-radius: 12px;
     font-size: 1rem;
     transition: all 0.3s ease;
-    font-family: inherit;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #aaa;
+    font-size: 0.95rem;
 }
 
 input:focus, textarea:focus {
@@ -215,7 +266,7 @@ input:focus, textarea:focus {
 
 textarea {
     resize: vertical;
-    min-height: 120px;
+    min-height: 140px;
 }
 
 button {
@@ -230,6 +281,7 @@ button {
     transition: all 0.3s ease;
     text-transform: uppercase;
     letter-spacing: 1px;
+    font-family: 'Poppins', sans-serif;
 }
 
 button:hover {
@@ -243,18 +295,26 @@ button:hover {
         gap: 1.5rem;
         padding: 0 2rem;
     }
-    
+
     section {
         padding: 80px 3%;
     }
-    
+
+    h2 {
+        font-size: 2rem;
+    }
+
     .projects-grid {
         grid-template-columns: 1fr;
         gap: 1.5rem;
     }
-    
+
     .project-card {
         padding: 2rem 1.5rem;
+    }
+
+    #about p {
+        font-size: 1rem;
     }
 }
 
@@ -264,8 +324,35 @@ button:hover {
         gap: 1rem;
         align-items: center;
     }
-    
+
     .hero h1 {
         font-size: 2.5rem;
     }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+}
+.contact-info {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.contact-info a {
+  color: #3498db;
+  font-weight: 600;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
 }
